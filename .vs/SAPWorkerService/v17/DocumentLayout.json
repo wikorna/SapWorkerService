@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\sapworkerservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:sapworkerservice.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\fileprocess\\purchaseorderfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:fileprocess\\purchaseorderfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\fileprocess\\itemfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:fileprocess\\itemfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\fileprocess\\forecastfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:fileprocess\\forecastfileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\services\\fileprocessoroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:services\\fileprocessoroptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|d:\\x64source.net\\source\\worker services\\sapworkerservice\\services\\sqldbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1C007EB-2962-4A24-BA81-731716C14E9D}|SAPWorkerService.csproj|solutionrelative:services\\sqldbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SAPWorkerService",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\SAPWorkerService.csproj",
+              "RelativeDocumentMoniker": "SAPWorkerService.csproj",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\SAPWorkerService.csproj",
+              "RelativeToolTip": "SAPWorkerService.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-19T07:51:51.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "appsettings.Development.json",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\appsettings.Development.json",
+              "RelativeToolTip": "appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T04:51:19.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Worker.cs",
+              "RelativeDocumentMoniker": "Worker.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Worker.cs",
+              "RelativeToolTip": "Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:10:01.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForecastFileProcessor.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\ForecastFileProcessor.cs",
+              "RelativeDocumentMoniker": "FileProcess\\ForecastFileProcessor.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\ForecastFileProcessor.cs",
+              "RelativeToolTip": "FileProcess\\ForecastFileProcessor.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAAAAAKMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T18:05:19.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FileProcessorOptions.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Services\\FileProcessorOptions.cs",
+              "RelativeDocumentMoniker": "Services\\FileProcessorOptions.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Services\\FileProcessorOptions.cs",
+              "RelativeToolTip": "Services\\FileProcessorOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T16:19:08.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ItemFileProcessor.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\ItemFileProcessor.cs",
+              "RelativeDocumentMoniker": "FileProcess\\ItemFileProcessor.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\ItemFileProcessor.cs",
+              "RelativeToolTip": "FileProcess\\ItemFileProcessor.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAlwDwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:28:29.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PurchaseOrderFileProcessor.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\PurchaseOrderFileProcessor.cs",
+              "RelativeDocumentMoniker": "FileProcess\\PurchaseOrderFileProcessor.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\FileProcess\\PurchaseOrderFileProcessor.cs",
+              "RelativeToolTip": "FileProcess\\PurchaseOrderFileProcessor.cs",
+              "ViewState": "AgIAAAsBAAAAAAAAAAAuwBkBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:07:54.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SqlDbConnectionFactory.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Services\\SqlDbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "Services\\SqlDbConnectionFactory.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Services\\SqlDbConnectionFactory.cs",
+              "RelativeToolTip": "Services\\SqlDbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T13:46:39.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\x64Source.NET\\Source\\Worker Services\\SAPWorkerService\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAMwDkAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T12:44:19.634Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
